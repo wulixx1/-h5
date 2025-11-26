@@ -14,7 +14,7 @@ defineProps({ cta: Object })
 </script>
 
 <style scoped>
-.cta { width: min(900px, 92vw); text-align: center; color: #fff; }
+.cta { width: min(900px, 90vw); text-align: center; color: #fff; }
 .title { font-size: clamp(28px, 4.6vw, 48px); font-weight: 800; }
 .desc { margin-top: 14px; opacity: .88; }
 .actions { margin-top: 28px; display: flex; gap: 12px; justify-content: center; }

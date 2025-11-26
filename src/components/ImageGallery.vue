@@ -12,7 +12,7 @@ defineProps({ images: Array })
 </script>
 
 <style scoped>
-.grid { width: min(1100px, 92vw); display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid { width: min(1100px, 90vw); display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .item { aspect-ratio: 1 / 1; border-radius: 16px; overflow: hidden; background: rgba(255,255,255,.06); display: grid; place-items: center; color: #fff; }
 .ph { font-weight: 700; opacity: .85; }
 img { width: 100%; height: 100%; object-fit: cover; display: block; }
